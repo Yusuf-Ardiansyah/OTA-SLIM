@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.3.4.5.6.7.9.29",
-  "versionCode": 123456819,
+  "versionName": "1.2.3.4.5.6.7.9.30",
+  "versionCode": 123456820,
   "apkUrl": "https://raw.githubusercontent.com/Yusuf-Ardiansyah/OTA-SLIM/main/Y-Tube.apk",
   "fileSize": 203827,
   "sizeFormatted": "199.05 KB",
-  "sha256": "fb3786c37110cb60dab0d7950d7854644787072f4992bd56e84d3ae190a82d24",
-  "crcManifest": "0x9B2E4EE0",
+  "sha256": "3e6db8197f15f1d105718b3fc74ac60e6b4cb3e69dea8ab85b526ce79d25971c",
+  "crcManifest": "0x10050AAD",
   "crcResources": "0xEB8DA569",
   "changelog": [
     "[+] Size  (199.05 KB)",
